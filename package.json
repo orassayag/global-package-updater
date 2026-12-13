@@ -107,7 +107,7 @@
     "eslint-config-prettier": "^10.2.0",
     "eslint-plugin-prettier": "^5.5.7",
     "prettier": "^3.10.2",
-    "tsx": "^4.23.15",
+    "tsx": "^4.23.16",
     "typescript": "^7.0.2",
     "typescript-eslint": "^8.75.0",
     "vitest": "^5.1.2"
