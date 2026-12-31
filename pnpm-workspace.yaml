@@ -1,4 +1,4 @@
 allowBuilds:
   esbuild: true
 minimumReleaseAgeExclude:
-  - tsx@4.23.18
+  - eslint-config-prettier@10.3.0
